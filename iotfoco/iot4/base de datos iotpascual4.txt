@@ -1,0 +1,12 @@
+DROP TABLE IF EXISTS estado_leds;
+
+CREATE TABLE estado_leds (
+    id INT PRIMARY KEY,
+    estado BOOLEAN NOT NULL
+);
+
+INSERT INTO estado_leds (id, estado) VALUES 
+(1, 0),  -- LED 1
+(2, 0),  -- LED 2
+(3, 0),  -- LED 3
+(4, 0);  -- LED 4

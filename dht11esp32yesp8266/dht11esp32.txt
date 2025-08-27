@@ -1,0 +1,90 @@
+#include <DHT.h>
+#include <WiFi.h>
+#include <HTTPClient.h>
+
+#define DHTPIN 4          // Usar número de GPIO (ejemplo: GPIO4)
+#define DHTTYPE DHT11
+
+const char* ssid = "PASCUALITOFER";
+const char* password = "93939393";
+const char* serverUrl = "http://dht11.pascualitofer.pro/insertardato.php";
+const String apiKey = "7d3f8a1c5b9e02f4a6d7c0b893e5a1f2";
+
+DHT dht(DHTPIN, DHTTYPE);
+WiFiClient wifiClient;
+
+void setup() {
+  Serial.begin(115200);
+  dht.begin();
+  
+  Serial.println("\nIniciando sistema...");
+  Serial.println("Conectando a WiFi: " + String(ssid));
+  
+  WiFi.begin(ssid, password);
+  
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  
+  Serial.println("\n>> Conexión WiFi exitosa!");
+  Serial.print("Dirección IP: ");
+  Serial.println(WiFi.localIP());
+}
+
+void loop() {
+  float humidity = dht.readHumidity();
+  float temperature = dht.readTemperature();
+
+  if (isnan(humidity) || isnan(temperature)) {
+    Serial.println(">> Error: Fallo en la lectura del sensor DHT11!");
+    delay(2000);
+    return;
+  }
+
+  Serial.println("\n=== Datos del Sensor ===");
+  Serial.print("Temperatura: "); 
+  Serial.print(temperature); 
+  Serial.println(" °C");
+  Serial.print("Humedad: "); 
+  Serial.print(humidity); 
+  Serial.println(" %");
+
+  sendToServer(temperature, humidity);
+  delay(5000); // Intervalo de 30 segundos
+}
+
+void sendToServer(float temp, float hum) {
+  if (WiFi.status() == WL_CONNECTED) {
+    HTTPClient http;
+    
+    // Configuración específica para ESP32
+    http.begin(wifiClient, serverUrl);
+    http.addHeader("Content-Type", "application/x-www-form-urlencoded");
+
+    String postData = "api_key=" + apiKey 
+                    + "&temperatura=" + String(temp) 
+                    + "&humedad=" + String(hum);
+
+    Serial.println("\nEnviando datos al servidor...");
+    Serial.println("URL: " + String(serverUrl));
+    Serial.println("Payload: " + postData);
+
+    int httpCode = http.POST(postData);
+    
+    if (httpCode == HTTP_CODE_OK) {
+      Serial.println(">> Servidor respondió: 200 OK");
+      Serial.println("Respuesta: " + http.getString());
+    } else {
+      Serial.printf(">> Error HTTP: %d\n", httpCode);
+      Serial.println("Error: " + http.getString());
+    }
+    
+    http.end();
+    wifiClient.stop();  // Liberación de recursos crítica en ESP32
+  } else {
+    Serial.println(">> Error: WiFi desconectado!");
+    WiFi.reconnect();  // Mecanismo de reconexión automática
+    delay(5000);
+  }
+}

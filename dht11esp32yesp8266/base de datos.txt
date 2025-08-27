@@ -1,0 +1,6 @@
+CREATE TABLE datos_sensor (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    temperatura FLOAT NOT NULL,
+    humedad FLOAT NOT NULL,
+    fecha_hora TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

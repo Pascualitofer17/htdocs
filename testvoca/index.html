@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Vocacional Completo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        .results {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Test Vocacional Completo</h1>
+        <p>Identifica tus intereses, habilidades y valores para descubrir tu carrera ideal.</p>
+    </div>
+
+    <div class="container mt-4">
+        <div id="test-section">
+            <h2 class="mb-4">Preguntas</h2>
+            <form id="vocational-test">
+                <h3>Intereses</h3>
+                <div class="question">
+                    <label class="form-label">1. ¿Disfrutas resolver problemas lógicos o matemáticos?</label>
+                    <select class="form-select" name="q1">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label class="form-label">2. ¿Te gusta crear proyectos artísticos o manualidades?</label>
+                    <select class="form-select" name="q2">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <h3>Habilidades</h3>
+                <div class="question">
+                    <label class="form-label">3. ¿Eres bueno organizando actividades o eventos?</label>
+                    <select class="form-select" name="q3">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label class="form-label">4. ¿Tienes facilidad para comunicarte con los demás?</label>
+                    <select class="form-select" name="q4">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <h3>Valores</h3>
+                <div class="question">
+                    <label class="form-label">5. ¿Prefieres trabajar en un entorno estable y seguro?</label>
+                    <select class="form-select" name="q5">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label class="form-label">6. ¿Te motiva más ayudar a las personas que obtener beneficios económicos?</label>
+                    <select class="form-select" name="q6">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <h3>Personalidad</h3>
+                <div class="question">
+                    <label class="form-label">7. ¿Eres una persona extrovertida y sociable?</label>
+                    <select class="form-select" name="q7">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <div class="question">
+                    <label class="form-label">8. ¿Te consideras organizado y metódico?</label>
+                    <select class="form-select" name="q8">
+                        <option value="">Seleccione una opción</option>
+                        <option value="5">Totalmente</option>
+                        <option value="4">A menudo</option>
+                        <option value="3">A veces</option>
+                        <option value="2">Rara vez</option>
+                        <option value="1">Nunca</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn btn-primary mt-4" id="submit-test">Ver Resultados</button>
+            </form>
+        </div>
+
+        <div id="results-section" class="results mt-4">
+            <h2>Resultados</h2>
+            <p id="results-text"></p>
+            <button class="btn btn-secondary" id="retake-test">Volver a intentar</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('#submit-test').click(function() {
+                const answers = $('#vocational-test').serializeArray();
+                let total = 0;
+                let valid = true;
+
+                answers.forEach(answer => {
+                    if (!answer.value) {
+                        valid = false;
+                    } else {
+                        total += parseInt(answer.value);
+                    }
+                });
+
+                if (!valid) {
+                    alert('Por favor, responda todas las preguntas.');
+                    return;
+                }
+
+                let message = '';
+
+                if (total >= 32) {
+                    message = 'Tus resultados indican un perfil adecuado para carreras sociales, creativas y colaborativas.';
+                } else if (total >= 24) {
+                    message = 'Tus resultados sugieren un perfil técnico o de resolución de problemas.';
+                } else {
+                    message = 'Tus resultados indican un perfil ideal para carreras prácticas o manuales.';
+                }
+
+                $('#results-text').text(message);
+                $('#test-section').hide();
+                $('#results-section').show();
+            });
+
+            $('#retake-test').click(function() {
+                $('#vocational-test')[0].reset();
+                $('#results-section').hide();
+                $('#test-section').show();
+            });
+        });
+    </script>
+</body>
+</html>

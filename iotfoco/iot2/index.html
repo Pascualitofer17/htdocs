@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Control de LEDs Remoto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {font-family: Arial; text-align: center; margin: 0 auto; padding: 20px;}
+    .btn {
+      padding: 15px 25px;
+      font-size: 18px;
+      margin: 10px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      min-width: 100px;
+    }
+    .on {background-color: #4CAF50; color: white;}
+    .off {background-color: #555555; color: white;}
+    .container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    .status {color: #666; margin-top: 20px;}
+  </style>
+</head>
+<body>
+  <h1>Control de LEDs</h1>
+  <div class="container">
+    <button class="btn" id="led1" onclick="controlLED(1)">LED1 OFF</button>
+    <button class="btn" id="led2" onclick="controlLED(2)">LED2 OFF</button>
+    <button class="btn" id="led3" onclick="controlLED(3)">LED3 OFF</button>
+    <button class="btn" id="led4" onclick="controlLED(4)">LED4 OFF</button>
+  </div>
+  <div class="status" id="status">Conectado: <span id="ipAddress"></span></div>
+
+  <script>
+    function controlLED(ledNum) {
+      var btn = document.getElementById('led' + ledNum);
+      var estadoActual = btn.innerHTML.split(' ')[1];
+      var nuevoEstado = estadoActual === 'ON' ? 'OFF' : 'ON';
+      
+      // Control local
+      var xhr = new XMLHttpRequest();
+      xhr.open("GET", "/control?led=" + ledNum + "&state=" + nuevoEstado, true);
+      xhr.send();
+      
+      btn.innerHTML = 'LED' + ledNum + ' ' + nuevoEstado;
+      btn.className = 'btn ' + (nuevoEstado === 'ON' ? 'on' : 'off');
+      
+      // Sincronizar con hosting externo
+      fetch('http://iotfoco.pascualitofer.pro/api.php', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: new URLSearchParams({
+          api_key: 'TUFuB3N1p3rS3gur@',
+          action: 'set',
+          led: ledNum,
+          state: nuevoEstado
+        })
+      });
+    }
+
+    function updateStatus(ip) {
+      document.getElementById('ipAddress').innerText = ip;
+    }
+
+    // Actualizar el estado de los LEDs al cargar la página
+    window.onload = function() {
+      fetch('http://iotfoco.pascualitofer.pro/api.php?action=get_status')
+        .then(response => response.json())
+        .then(data => {
+          // Actualizar el estado de los LEDs
+          for (let i = 0; i < 4; i++) {
+            let led = data["led" + (i + 1)];
+            let btn = document.getElementById("led" + (i + 1));
+            btn.innerHTML = "LED" + (i + 1) + " " + (led === "ON" ? "ON" : "OFF");
+            btn.className = "btn " + (led === "ON" ? "on" : "off");
+          }
+          updateStatus(data.ip);
+        })
+        .catch(err => console.error('Error al obtener estado de los LEDs:', err));
+    };
+  </script>
+</body>
+</html>

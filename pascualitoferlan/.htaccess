@@ -1,0 +1,70 @@
+# Activar el motor de reescritura
+RewriteEngine On
+
+# Redireccionar todas las solicitudes a index.php
+RewriteRule ^([-a-zA-Z0-9/]+)$ index.php?url=$1 [L,QSA]
+
+# Proteger el archivo .htaccess de accesos no autorizados
+<Files .htaccess>
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Bloquear el acceso a directorios sensibles
+RedirectMatch 403 ^/(?:\.git|\.svn|backups|logs|private)/
+
+# Ocultar la versión de Apache y PHP
+ServerSignature Off
+Header unset X-Powered-By
+
+# Desactivar el listado de directorios
+Options -Indexes
+
+# Prevenir ataques de XSS y clickjacking
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "DENY"
+Header set X-XSS-Protection "1; mode=block"
+
+# Forzar el uso de HTTPS (si tu sitio soporta HTTPS)
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Controlar el acceso a archivos PHP
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
+
+# Limitar el tamaño de los archivos de subida (ajusta según tus necesidades)
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+
+# Prevenir el caching de archivos sensibles
+<FilesMatch "\.(php|phar|phtml|pht|htaccess)$">
+    Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    Header set Pragma "no-cache"
+    Header set Expires "Thu, 01 Jan 1970 00:00:00 GMT"
+</FilesMatch>
+
+
+
+
+# Proteger archivos de configuración
+#<FilesMatch "(^.*\.(php|inc|ini|log|sh|bak)$)">
+#    Order Allow,Deny
+#    Deny from all
+#</FilesMatch>
+
+## Proteger contra la inyección de archivos maliciosos
+#<FilesMatch "\.(php|phar|phtml|pht)$">
+#    Deny from all
+#</FilesMatch>
+
+
+# Evitar la ejecución de scripts PHP en directorios de subida (ajusta la ruta)
+#<Directory "/path/to/uploads">
+#    php_flag engine off
+#</Directory>
+
+
+
+

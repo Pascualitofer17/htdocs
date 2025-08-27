@@ -1,0 +1,11 @@
+-- Eliminar tabla anterior si existe
+DROP TABLE IF EXISTS estado_leds;
+
+-- Crear nueva tabla en español
+CREATE TABLE estado_leds (
+    id INT PRIMARY KEY,
+    estado BOOLEAN NOT NULL
+);
+
+-- Insertar registro inicial
+INSERT INTO estado_leds (id, estado) VALUES (1, 0);

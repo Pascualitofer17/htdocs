@@ -1,0 +1,16 @@
+# Habilitar el motor de reescritura
+RewriteEngine On
+
+# IMPORTANTE: Definir la ruta base del proyecto
+RewriteBase /sii400/universidad/
+
+# Evitar que se listen los directorios
+Options -Indexes
+
+# Redirigir si la solicitud no es un archivo existente
+RewriteCond %{REQUEST_FILENAME} !-f
+# Redirigir si la solicitud no es un directorio existente
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# REGLA: Captura la ruta y la pasa como parámetro GET a index.php
+RewriteRule ^(.*)$ index.php?ruta=$1 [L,QSA]

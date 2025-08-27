@@ -1,0 +1,1012 @@
+[08-May-2024 23:26:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:27:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:27:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:27:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:28:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:30:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:30:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:31:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:32:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:33:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:33:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:33:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:33:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:34:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:38:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:39:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:40:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:41:21 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:44:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:44:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:44:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:44:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:45:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:48:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:48:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:49:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:49:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:50:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:50:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:56:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:56:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:56:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:56:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:56:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:57:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:32 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:58:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:59:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[08-May-2024 23:59:31 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:00:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:00:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:00:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:01:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:01:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:01:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:01:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:03:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:06:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:06:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:07:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:09:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:10:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:13:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:14:14 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:14:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'pascuali_tofer'@'localhost' (using password: YES) in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1Pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:16:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:16:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'priva14.spindns.com' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=216....', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'priva14.spindns.com' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=216....', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'priva14.spindns.com' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=216....', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:17:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'priva14.spindns.com' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=216....', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:18:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'priva14.spindns.com' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=216....', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:18:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'priva14.spindns.com' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=216....', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:19:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:19:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:19:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:19:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:19:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:24:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12
+[09-May-2024 00:27:28 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1044] Access denied for user 'pascuali_tofer'@'localhost' to database 'pascuali_pascual' in /home/pascuali/public_html/admin/Modelos/ConexionBD.php:12
+Stack trace:
+#0 /home/pascuali/public_html/admin/Modelos/ConexionBD.php(12): PDO->__construct('mysql:host=loca...', 'pascuali_tofer', '@1pascualitofer')
+#1 /home/pascuali/public_html/Modelos/inicioM.php(9): ConexionBD::cBD()
+#2 /home/pascuali/public_html/Controladores/inicioC.php(9): InicioM::VerGenerales1M('generales')
+#3 /home/pascuali/public_html/Vistas/modulos/generales1.php(6): InicioC->VerGenerales1C()
+#4 /home/pascuali/public_html/Vistas/plantilla.php(15): include('/home/pascuali/...')
+#5 /home/pascuali/public_html/Controladores/plantillaC.php(7): include('/home/pascuali/...')
+#6 /home/pascuali/public_html/index.php(31): PlantillaC->LlamarPlantilla()
+#7 {main}
+  thrown in /home/pascuali/public_html/admin/Modelos/ConexionBD.php on line 12

@@ -1,0 +1,115 @@
+#include <DHT.h>
+#include <WiFi.h>
+#include <HTTPClient.h>
+#include <Wire.h>
+#include <LiquidCrystal_I2C.h>
+
+// Configuración LCD 16x2 I2C
+LiquidCrystal_I2C lcd(0x27, 16, 2); // Dirección I2C, columnas, filas
+
+// Configuración DHT11
+#define DHTPIN 4
+#define DHTTYPE DHT11
+DHT dht(DHTPIN, DHTTYPE);
+
+// Credenciales WiFi
+const char* ssid = "PASCUALITOFER";
+const char* password = "93939393";
+
+// Configuración del servidor
+const char* serverUrl = "http://dht11.pascualitofer.pro/insertardato.php";
+const String apiKey = "7d3f8a1c5b9e02f4a6d7c0b893e5a1f2";
+
+WiFiClient wifiClient;
+
+void setup() {
+  Serial.begin(115200);
+  
+  // Inicializar LCD
+  lcd.init();
+  lcd.backlight();
+  lcd.clear();
+  
+  // Iniciar sensor DHT
+  dht.begin();
+
+  // Mensaje inicial LCD
+  lcd.setCursor(0, 0);
+  lcd.print("Iniciando...");
+  
+  conectarWiFi();
+}
+
+void loop() {
+  float humedad = dht.readHumidity();
+  float temperatura = dht.readTemperature();
+
+  // Mostrar en LCD
+  lcd.clear();
+  lcd.setCursor(0, 0);
+  lcd.print("Temp: ");
+  lcd.print(temperatura);
+  lcd.print((char)223); // Símbolo grados
+  lcd.print("C");
+  
+  lcd.setCursor(0, 1);
+  lcd.print("Hum:  ");
+  lcd.print(humedad);
+  lcd.print("%");
+
+  // Enviar datos cada 30 segundos
+  static unsigned long ultimoEnvio = 0;
+  if (millis() - ultimoEnvio >= 30000) {
+    enviarDatos(temperatura, humedad);
+    ultimoEnvio = millis();
+    
+    // Mostrar estado WiFi en LCD
+    lcd.setCursor(13, 1);
+    lcd.print(WiFi.status() == WL_CONNECTED ? "OK" : "ER");
+  }
+  
+  delay(2000); // Espera para nuevas lecturas
+}
+
+void conectarWiFi() {
+  lcd.clear();
+  lcd.print("Conectando WiFi");
+  lcd.setCursor(0, 1);
+  lcd.print(ssid);
+  
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    lcd.print(".");
+  }
+  
+  lcd.clear();
+  lcd.print("WiFi Conectado!");
+  lcd.setCursor(0, 1);
+  lcd.print("IP: ");
+  lcd.print(WiFi.localIP());
+  delay(2000);
+}
+
+void enviarDatos(float temp, float hum) {
+  if (WiFi.status() == WL_CONNECTED) {
+    HTTPClient http;
+    http.begin(wifiClient, serverUrl);
+    http.addHeader("Content-Type", "application/x-www-form-urlencoded");
+
+    String postData = "api_key=" + apiKey 
+                    + "&temperatura=" + String(temp) 
+                    + "&humedad=" + String(hum);
+
+    int httpCode = http.POST(postData);
+    
+    if (httpCode == HTTP_CODE_OK) {
+      Serial.println("Datos enviados OK");
+    } else {
+      Serial.println("Error en envio");
+    }
+    
+    http.end();
+    wifiClient.stop();
+  }
+}

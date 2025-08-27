@@ -1,0 +1,47 @@
+# .htaccess - Configuraciones de seguridad para el proyecto
+
+# 1. Desactivar el listado de directorios
+Options -Indexes
+
+# 2. Proteger archivos sensibles
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# 3. Bloquear acceso a archivos ocultos (comienzan con un punto)
+RedirectMatch 404 /\..*$
+
+# 4. Denegar el acceso directo a archivos de configuración de Composer
+<FilesMatch "(composer\.json|composer\.lock)">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# 5. Proteger la carpeta vendor (para que no se puedan listar o acceder a sus archivos directamente)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(vendor) - [F,L,NC]
+</IfModule>
+
+# 6. Impedir el acceso directo a carpetas internas sensibles (model y controller)
+<IfModule mod_rewrite.c>
+    RewriteCond %{REQUEST_URI} ^/(model|controller) [NC]
+    RewriteRule .* - [F,L]
+</IfModule>
+
+# 7. Establecer cabeceras de seguridad
+<IfModule mod_headers.c>
+    # Evita que el navegador interprete archivos en un tipo diferente al declarado
+    Header set X-Content-Type-Options "nosniff"
+    # Activa la protección contra ataques XSS en navegadores compatibles
+    Header set X-XSS-Protection "1; mode=block"
+    # Evita que tu sitio sea embebido en un iframe en otros dominios (Clickjacking)
+    Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# 8. Forzar HTTPS (opcional, si tienes SSL configurado)
+<IfModule mod_rewrite.c>
+    RewriteCond %{HTTPS} off
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>

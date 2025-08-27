@@ -1,0 +1,13 @@
+-- Eliminar tabla anterior
+DROP TABLE IF EXISTS estado_leds;
+
+-- Nueva estructura
+CREATE TABLE estado_leds (
+    id INT PRIMARY KEY,
+    estado BOOLEAN NOT NULL
+);
+
+-- Insertar ambos LEDs
+INSERT INTO estado_leds (id, estado) VALUES 
+(1, 0),  -- LED 1
+(2, 0);  -- LED 2
